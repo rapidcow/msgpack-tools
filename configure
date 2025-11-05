@@ -106,8 +106,8 @@ fetch_lib mpack mpack-20170122-df17e83f.tar.gz \
     "https://github.com/ludocode/mpack/archive/df17e83f0fa8571b9cd0d8ccf38144fa90e244d1.tar.gz"
 
 fetch_lib rapidjson rapidjson-20160720-99ba17bd.tar.gz \
-    dcf3f10e51ea0f51cd0756d36e5bfa24b2c8c57f9c33dfcce0c951608bf7af4b \
-    "https://github.com/Tencent/rapidjson/archive/99ba17bd66a85ec64a2f322b68c2b9c3b77a4391.tar.gz"
+    3baeb2c4e89d2e02ea939f8f02e3faec7f1e0f19d538afb70500903e3acf5713 \
+    "https://github.com/Tencent/rapidjson/archive/9bd618f545ab647e2c3bcbf2f1d87423d6edf800.tar.gz"
 
 LIBB64_VERSION=1.2.1
 fetch_lib libb64 libb64-${LIBB64_VERSION}.zip \
